@@ -1,8 +1,8 @@
 ---
 title: "HASTS416 - Stochastic Processes: Tutorial 1 Solutions in R"
-author: "Tapiwa Mhondiwa, 
-         R229118P,
-         HDSC"
+author: "Lilliosa Vurayayi, 
+         R227579H,
+         HASTS"
 date: "`r Sys.Date()`"
 output: 
   html_document:
